@@ -1,0 +1,27 @@
+{
+  "name": "neural-architect-premium-landing",
+  "version": "1.0.0",
+  "description": "Лендинг для NEURAL_ARCHITECT_PREMIUM++ - визуальная проработка блюд",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build step needed'",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": [
+    "neural-architect",
+    "food-visualization",
+    "restaurant",
+    "landing-page",
+    "netlify"
+  ],
+  "author": "smolyaninovchef",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
